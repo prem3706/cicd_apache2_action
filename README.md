@@ -1,6 +1,6 @@
 # 🚀 Static Website Deployment on AWS EC2 with Apache2
 
-[![Deploy](https://github.com/YOUR_USERNAME/aws-cicd-demo/actions/workflows/github-actions-ec2.yml/badge.svg)](https://github.com/YOUR_USERNAME/aws-cicd-demo/actions/workflows/github-actions-ec2.yml)
+[![Deploy](https://github.com/prem3706/cicd_apache2_action/actions/workflows/github-actions-ec2.yml/badge.svg)](https://github.com/prem3706/cicd_apache2_action/actions/workflows/github-actions-ec2.yml)
 ![AWS EC2](https://img.shields.io/badge/AWS-EC2-FF9900)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420?logo=ubuntu&logoColor=white)
 ![Apache2](https://img.shields.io/badge/Web_Server-Apache2-D22128)
